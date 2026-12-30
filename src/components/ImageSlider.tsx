@@ -17,7 +17,7 @@ type propsType = {
 const ImageSlider = ({ images }: propsType) => {
   const { projectName } = useParams()
 
-  const imgUrl = `http://localhost:8080/911_trpanglomhel/assets/uploads/`;
+  const imgUrl = `https://trpanglomhel.tsdpos.com/assets/uploads/`;
 
   return (
     <Swiper

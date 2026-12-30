@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: { projectName: stri
   try {
     const controller = new AbortController();
     const timeoutId = setTimeout(() => controller.abort(), 2500);
-    const response = await fetch(`http://localhost:8080/911_trpanglomhel/api/DriverController/setting`, {
+    const response = await fetch(`https://trpanglomhel.tsdpos.com/api/DriverController/setting`, {
       next: { revalidate: 3600 },
       signal: controller.signal,
     });
@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: { params: { projectName: stri
     return {
       title: data.site_name || "Sokkhem មីហឹរ",
       icons: data.logo
-        ? `http://localhost:8080/911_trpanglomhel/assets/uploads/logos/${data.logo}`
+        ? `https://trpanglomhel.tsdpos.com/assets/uploads/logos/${data.logo}`
         : "/default-icon.png",
     };
   } catch (error) {

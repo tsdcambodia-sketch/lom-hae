@@ -123,7 +123,7 @@ export default function TableSelectionPage() {
         if (!isMounted || !brandData) return;
         setStoreInfo({
           siteName: brandData.site_name || "Tonle Coffee",
-          logoUrl: `http://localhost:8080/911_trpanglomhel/assets/uploads/logos/${brandData.logo}`
+          logoUrl: `https://trpanglomhel.tsdpos.com/assets/uploads/logos/${brandData.logo}`
         });
       })
       .catch(() => { });

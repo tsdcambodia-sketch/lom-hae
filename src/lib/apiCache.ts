@@ -1,8 +1,8 @@
 import axios from "axios";
 import { MenuType } from "@/types/model";
 
-export const API_BASE_URL = "http://localhost:8080/911_trpanglomhel/api/DriverController";
-export const ASSETS_BASE_URL = "http://localhost:8080/911_trpanglomhel/assets/uploads/";
+export const API_BASE_URL = "https://trpanglomhel.tsdpos.com/api/DriverController";
+export const ASSETS_BASE_URL = "https://trpanglomhel.tsdpos.com/assets/uploads/";
 
 const CACHE_TTL_MS = 5 * 60 * 1000; // 5 minutes cache TTL for static/semi-static data
 const TABLES_TTL_MS = 15 * 1000; // 15 seconds cache TTL for tables status

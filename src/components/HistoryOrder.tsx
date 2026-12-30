@@ -23,7 +23,7 @@ export default function HistoryOrder({ cartItem, cur, index }: PropsType) {
     const actual_price = numeral(price).format('0.[00]');
     const qty = numeral(quantity).format('0')
     // Construct image URL
-    const imgUrl = `http://localhost:8080/911_trpanglomhel/assets/uploads/`;
+    const imgUrl = `https://trpanglomhel.tsdpos.com/assets/uploads/`;
 
     return (
         <>

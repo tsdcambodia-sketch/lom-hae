@@ -40,7 +40,7 @@ function Cart({ cartItem, isOrderPage, cur }: PropType) {
   const [isModalOpen, setIsModalOpen] = useState(false); // Sok Thean popup Component
 
   // Base URL for image
-  const imgUrl = `http://localhost:8080/911_trpanglomhel/assets/uploads/`;
+  const imgUrl = `https://trpanglomhel.tsdpos.com/assets/uploads/`;
 
   // Handle adding item to cart
   const handleOrder = (comment?: string, selectedVariant?: ProductVariant | null) => { //Sok Thean Add comment

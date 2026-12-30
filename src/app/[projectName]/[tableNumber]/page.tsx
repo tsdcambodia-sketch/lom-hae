@@ -33,7 +33,7 @@ export default function Home() {
         const formData = new FormData();
         formData.append("table_num", `${tableNumber}`);
         const response = await axios.post(
-          `http://localhost:8080/911_trpanglomhel/api/DriverController/orders`,
+          `https://trpanglomhel.tsdpos.com/api/DriverController/orders`,
           formData,
           { timeout: 8000 }
         );
@@ -64,7 +64,7 @@ export default function Home() {
   const [cur, setCur] = useState(null);
 
 
-  const imgUrl = `http://localhost:8080/911_trpanglomhel/assets/uploads/`;
+  const imgUrl = `https://trpanglomhel.tsdpos.com/assets/uploads/`;
 
   // Fetch data on component mount (uses pre-warmed cache from table selection when available)
   useEffect(() => {

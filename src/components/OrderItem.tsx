@@ -83,7 +83,7 @@ export default function OrderItem({ cur, historyOrder, setHistoryOrder, isClickO
       };
       const jsonData = JSON.stringify(data)
       const response = await axios.post(
-        `http://localhost:8080/911_trpanglomhel/api/DriverController/order`,
+        `https://trpanglomhel.tsdpos.com/api/DriverController/order`,
         jsonData,
         {
           headers: {

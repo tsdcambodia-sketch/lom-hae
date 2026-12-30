@@ -37,7 +37,7 @@ function NightFoodCart({ cartItem, isOrderPage, cur }: PropType) {
 
   const [isModalOpen, setIsModalOpen] = useState(false);
 
-  const imgUrl = `http://localhost:8080/911_trpanglomhel/assets/uploads/`;
+  const imgUrl = `https://trpanglomhel.tsdpos.com/assets/uploads/`;
 
   const handleOrder = (comment?: string, selectedVariant?: ProductVariant | null) => {
     setOrderItem((prev) => prev + 1);
